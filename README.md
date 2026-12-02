@@ -39,8 +39,6 @@ The UAV Simulation Lab tests how a simulated drone navigates around obstacles an
 
 I separated the simulation from the vision workload. Repeatable scenarios run on CPU, while the perception workspace can run YOLO on images and video using a GPU worker. The console lets you inspect simulation results alongside model evaluation artifacts when labeled results are available.
 
-[Explore the simulation source](https://github.com/Subuktageen-Farooqi/gps-denied-uav-autonomy-lab)
-
 ### UGV EvoSim
 
 UGV EvoSim is a PyBullet testbed for exploring how robot body design and locomotion affect multi-terrain traversal. The simulator assembles reusable locomotion modules into URDF robot models from genomes. It runs each candidate across simulated terrain conditions and measures how far it travels, how stable it stays, and whether it completes the course.
