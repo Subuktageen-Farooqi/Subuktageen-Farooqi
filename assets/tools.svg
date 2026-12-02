@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="32" viewBox="0 0 113 32" role="img" aria-label="Tech stack">
+  <rect x=".5" y=".5" width="112" height="31" rx="7" fill="#30231c" stroke="#856548"/>
+  <path d="m3 6-4 4 4 4m11-8 4 4-4 4M11 4l-4 13" transform="translate(11 6) scale(.9)" fill="none" stroke="#eab891" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="35" y="21" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#f5e4d3">Tech stack</text>
+</svg>
