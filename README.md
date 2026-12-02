@@ -3,12 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="#user-content-featured-projects"><img height="32" src="./assets/projects.svg" alt="Featured projects" /></a>
+  <a href="https://www.linkedin.com/in/subuktageenfarooqi/"><img height="32" src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:subuk657@gmail.com"><img height="32" src="./assets/email.svg" alt="Email" /></a>
   <a href="#user-content-tech-stack"><img height="32" src="./assets/tools.svg" alt="Tech stack" /></a>
+  <a href="#user-content-featured-projects"><img height="32" src="./assets/projects.svg" alt="Featured projects" /></a>
   <a href="#user-content-github-activity"><img height="32" src="./assets/activity.svg" alt="GitHub activity" /></a>
 </p>
 
 I’m a **Fullstack AI Engineer** with a background in computer engineering, currently pursuing an MS in Mechanical Engineering at NUST. I build computer vision applications and engineering tools, from searching camera footage by event to generating parametric CAD and validating it with a structural solver.
+
+## Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img width="100%" src="./assets/stack-light.svg" alt="Languages (Python, TypeScript, JavaScript, C++, PHP, SQL). Machine learning &amp; vision (PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, OpenCV, YOLO, NumPy). Web &amp; streaming (FastAPI, Next.js, React, WordPress, WooCommerce, Three.js, MediaMTX, WebRTC). CAD &amp; structural analysis (CadQuery, FreeCAD, Gmsh, CalculiX). Robotics &amp; simulation (PyBullet, URDF, ROS 2, Evolutionary search). Data &amp; deployment (SQLite, PostgreSQL, Git, Docker, Podman, Modal)." />
+</picture>
 
 ## Featured projects
 
@@ -39,13 +48,6 @@ UGV EvoSim is a PyBullet testbed for exploring how robot body design and locomot
 An evolutionary loop uses selection, crossover, and mutation to explore new designs. The simulator records fitness in a CSV leaderboard so I can compare candidates across terrain conditions and generations. The aim is to find designs worth prototyping by seeing which configurations transfer across terrain and where they struggle.
 
 I’m preparing browser demos for the projects on **GitHub Pages**, with **Modal** hosting the APIs and running compute on demand.
-
-## Tech stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img width="100%" src="./assets/stack-light.svg" alt="Languages (Python, TypeScript, JavaScript, C++, PHP, SQL). Machine learning &amp; vision (PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, OpenCV, YOLO, NumPy). Web &amp; streaming (FastAPI, Next.js, React, WordPress, WooCommerce, Three.js, MediaMTX, WebRTC). CAD &amp; structural analysis (CadQuery, FreeCAD, Gmsh, CalculiX). Robotics &amp; simulation (PyBullet, URDF, ROS 2, Evolutionary search). Data &amp; deployment (SQLite, PostgreSQL, Git, Docker, Podman, Modal)." />
-</picture>
 
 ## GitHub activity
 
