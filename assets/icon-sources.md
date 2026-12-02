@@ -10,7 +10,9 @@ The profile uses 46 × 46 pixel icon tiles, matching the standard size on [Najia
 - MediaMTX and WebRTC use the symbols from the [MediaMTX wordmark](https://github.com/bluenviron/mediamtx/blob/main/logo.png) and [WebRTC press kit](https://webrtc.github.io/webrtc-org/press/).
 - PyBullet uses the emblem from the [Bullet Physics Library mark](https://github.com/physics-playground/Bullet/blob/main/docs/logo/bullet_logo_2010_9.png).
 - Modal uses the symbol from the [Modal brand kit](https://modal.com/brand).
-- SQL, URDF, CalculiX, and evolutionary search are illustrated with original symbols.
+- CalculiX uses [Lav.png by Jbaylor](https://commons.wikimedia.org/wiki/File:Lav.png), a public-domain demo model screenshot with its background removed and sized to a 46 × 46 pixel tile.
+- URDF uses the same Devicon ROS mark as ROS 2.
+- SQL and evolutionary search are illustrated with original symbols.
 
 ## Devicon license
 
