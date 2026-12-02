@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-labelledby="title desc">
+  <title id="title">Subuktageen Ahmed Farooqi · Fullstack AI Engineer</title>
+  <desc id="desc">Computer vision, CAD and CAE, and robotics. A wireframe part and a faceted terrain mesh frame the title.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#241a14"/>
+      <stop offset="0.55" stop-color="#191512"/>
+      <stop offset="1" stop-color="#171412"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#86634a" stroke-opacity=".22"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop stop-color="white"/>
+      <stop offset=".25" stop-color="black"/>
+      <stop offset=".75" stop-color="black"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="edges">
+      <rect x="16" y="16" width="848" height="198" fill="url(#grid-fade)"/>
+    </mask>
+    <style>
+      .label { font-family: system-ui, sans-serif; font-weight: 650; letter-spacing: 3.2px; }
+      .rule { transform-origin: 440px 111px; }
+      @media (prefers-reduced-motion: no-preference) {
+        .rule { animation: reveal 750ms ease-out both; }
+      }
+      @keyframes reveal {
+        from { transform: scaleX(.18); opacity: .4; }
+        to { transform: scaleX(1); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x=".5" y=".5" width="879" height="229" rx="15" fill="url(#background)" stroke="#594131"/>
+  <rect x="16" y="16" width="848" height="198" rx="8" fill="url(#grid)" mask="url(#edges)"/>
+  <path d="M24 45V24H45M835 24h21v21M24 185v21h21m790 0h21v-21" fill="none" stroke="#a87550" stroke-opacity=".62"/>
+
+  <g fill="none" stroke="#c0845f" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <g opacity=".57">
+      <path d="M34 161l47-26 68 35-46 27zM34 161v9l69 36 46-27v-9M103 197v9"/>
+      <path d="M53 150v-49l28-16v50m-28-34 24 12 28-16-24-12m-4 28v41l28 14V97"/>
+      <path d="m77 154 26 15 21-12m-71-7 24 12 47-5" stroke-dasharray="3 4"/>
+      <ellipse cx="67" cy="126" rx="6" ry="10" transform="rotate(-25 67 126)"/>
+      <path d="M31 184l69 36m-69-40v7m69 29v7" stroke-opacity=".65"/>
+    </g>
+    <g opacity=".59">
+      <path d="m738 177 22-16 19-29 28 12 20-33 20 33 9 28-47 30z"/>
+      <path d="m738 177 39-4 32 29 7-34 40 4m-96-11 17 12 2-41 37 36 11-57m-48 21 28 12 9 24 31-24m-70 29 30-29m9 24 31 13" />
+      <circle cx="779" cy="132" r="2.5" fill="#d49d76"/>
+      <circle cx="827" cy="111" r="2.5" fill="#d49d76"/>
+      <circle cx="816" cy="168" r="2.5" fill="#d49d76"/>
+      <path d="M754 199h23m-23 0v-16m0 16-8 6" stroke-opacity=".65"/>
+    </g>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="440" y="91" fill="#f3e5d4" font-family="Georgia, 'Times New Roman', serif" font-size="51">Subuktageen Ahmed Farooqi</text>
+    <path class="rule" d="M362 111h156" stroke="#b77b54" stroke-width="1.25"/>
+    <text class="label" x="440" y="142" fill="#e2b18b" font-size="16">FULLSTACK AI ENGINEER</text>
+    <text x="440" y="176" fill="#d3bca7" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic">Computer vision · CAD/CAE · Robotics</text>
+  </g>
+</svg>
