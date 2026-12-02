@@ -44,7 +44,7 @@ I’m preparing browser demos for the projects on **GitHub Pages**, with **Modal
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img width="100%" src="./assets/stack-light.svg" alt="Application development (Python, Next.js, FastAPI, SQLite), vision and streaming (OpenCV, YOLO, MediaMTX, WebRTC), CAD and analysis (CadQuery, FreeCAD, Gmsh, CalculiX), robot simulation (PyBullet, URDF, evolutionary search)." />
+  <img width="100%" src="./assets/stack-light.svg" alt="Languages (Python, TypeScript, JavaScript, C++, PHP, SQL). Machine learning &amp; vision (PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, OpenCV, YOLO, NumPy). Web &amp; streaming (FastAPI, Next.js, React, WordPress, WooCommerce, Three.js, MediaMTX, WebRTC). CAD &amp; structural analysis (CadQuery, FreeCAD, Gmsh, CalculiX). Robotics &amp; simulation (PyBullet, URDF, ROS 2, Evolutionary search). Data &amp; deployment (SQLite, PostgreSQL, Git, Docker, Podman, Modal)." />
 </picture>
 
 ## GitHub activity
