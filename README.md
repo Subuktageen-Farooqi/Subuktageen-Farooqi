@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects"><img height="32" src="./assets/projects.svg" alt="Featured projects" /></a>
-  <a href="#tech-stack"><img height="32" src="./assets/tools.svg" alt="Tech stack" /></a>
-  <a href="#github-activity"><img height="32" src="./assets/activity.svg" alt="GitHub activity" /></a>
+  <a href="#user-content-featured-projects"><img height="32" src="./assets/projects.svg" alt="Featured projects" /></a>
+  <a href="#user-content-tech-stack"><img height="32" src="./assets/tools.svg" alt="Tech stack" /></a>
+  <a href="#user-content-github-activity"><img height="32" src="./assets/activity.svg" alt="GitHub activity" /></a>
 </p>
 
-I’m a **Fullstack AI Engineer** with a background in computer engineering, currently pursuing an MS in Mechanical Engineering at NUST. I build computer vision applications and engineering tools that connect AI models to workflows people can use, from searching video by event to generating CAD and checking it with a structural solver.
+I’m a **Fullstack AI Engineer** with a background in computer engineering, currently pursuing an MS in Mechanical Engineering at NUST. I build computer vision applications and engineering tools, from searching camera footage by event to generating parametric CAD and validating it with a structural solver.
 
 ## Featured projects
 
