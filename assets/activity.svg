@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="101" height="32" viewBox="0 0 101 32" role="img" aria-label="Activity">
-  <rect x=".5" y=".5" width="100" height="31" rx="7" fill="#30231c" stroke="#856548"/>
-  <path d="M2 11h4l2-5 3 10 3-8 2 3h4" transform="translate(11 6) scale(.9)" fill="none" stroke="#eab891" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="35" y="21" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#f5e4d3">Activity</text>
-</svg>

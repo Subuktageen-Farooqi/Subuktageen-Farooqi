@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/subuktageenfarooqi/"><img height="32" src="./assets/linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:subuk657@gmail.com"><img height="32" src="./assets/email.svg" alt="Email" /></a>
-  <a href="#user-content-tech-stack"><img height="32" src="./assets/tools.svg" alt="Tech stack" /></a>
-  <a href="#user-content-featured-projects"><img height="32" src="./assets/projects.svg" alt="Featured projects" /></a>
-  <a href="#user-content-github-activity"><img height="32" src="./assets/activity.svg" alt="GitHub activity" /></a>
+  <a href="https://www.linkedin.com/in/subuktageenfarooqi/"><img src="https://img.shields.io/badge/LinkedIn-2b221b?style=for-the-badge&amp;logo=linkedin&amp;logoColor=d9c3a0" alt="LinkedIn" /></a>
+  <a href="mailto:subuk657@gmail.com"><img src="https://img.shields.io/badge/Email-2b221b?style=for-the-badge&amp;logo=gmail&amp;logoColor=d9c3a0" alt="Email" /></a>
+  <a href="#user-content-tech-stack"><img src="https://img.shields.io/badge/Tech%20stack-2b221b?style=for-the-badge" alt="Tech stack" /></a>
+  <a href="#user-content-featured-projects"><img src="https://img.shields.io/badge/Featured%20projects-2b221b?style=for-the-badge" alt="Featured projects" /></a>
+  <a href="#user-content-github-activity"><img src="https://img.shields.io/badge/Activity-2b221b?style=for-the-badge&amp;logo=github&amp;logoColor=d9c3a0" alt="GitHub activity" /></a>
 </p>
 
 I’m a **Fullstack AI Engineer** with a background in computer engineering, currently pursuing an MS in Mechanical Engineering at NUST. I build computer vision applications and engineering tools, from searching camera footage by event to generating parametric CAD and validating it with a structural solver.
@@ -53,7 +53,7 @@ I’m preparing browser demos for the projects on **GitHub Pages**, with **Modal
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-two.vercel.app/graph?username=Subuktageen-Farooqi&amp;custom_title=Contribution%20activity&amp;bg_color=00000000&amp;color=cfa883&amp;title_color=f0dfce&amp;line=c88f68&amp;point=f0dfce&amp;area=true&amp;area_color=88583d&amp;hide_border=true" />
-    <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=Subuktageen-Farooqi&amp;custom_title=Contribution%20activity&amp;bg_color=00000000&amp;color=795439&amp;title_color=604431&amp;line=a76b43&amp;point=6d492f&amp;area=true&amp;area_color=d4ae89&amp;hide_border=true" alt="Recent GitHub contribution activity" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-two.vercel.app/graph?username=Subuktageen-Farooqi&amp;bg_color=00000000&amp;color=a68b64&amp;title_color=e6d9c2&amp;line=d9c3a0&amp;point=e6d9c2&amp;area=true&amp;area_color=6b5644&amp;hide_border=true" />
+    <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=Subuktageen-Farooqi&amp;bg_color=00000000&amp;color=8a6a45&amp;title_color=2b221b&amp;line=5c4632&amp;point=2b221b&amp;area=true&amp;area_color=bf9f73&amp;hide_border=true" alt="Recent GitHub contribution activity" />
   </picture>
 </p>
